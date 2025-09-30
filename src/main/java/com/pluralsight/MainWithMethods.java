@@ -13,7 +13,7 @@ public class MainWithMethods {
         double priceOfBasicCarRentalPerDay = 29.99;
         float percentSurchargeForUnderage = 0.30f;
         int userAgeLimit = 25;
-        
+
         //what values do I need to get from the user?
         String pickupDate = promptForString("When do you want to rent the car");
         int numberOfDays = promptForInt("How many days do you need it");
@@ -49,7 +49,7 @@ public class MainWithMethods {
         return numberOfDays * dayprice;
     }
 
-    private static boolean promptForYesNo(Scanner scanner, String questionToAsk){
+    private static boolean promptForYesNo(String questionToAsk){
         System.out.print(questionToAsk + "(Y/N): ");
         String result = scanner.nextLine();
         return (result.equalsIgnoreCase("Y") || result.equalsIgnoreCase("YES") || result.equalsIgnoreCase("yup"));
